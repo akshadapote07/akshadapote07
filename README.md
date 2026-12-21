@@ -53,25 +53,6 @@
 
 ---
 
-## ◈ Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🎓 Campus OS</h3>
-      <p>A campus-focused project exploring structured student data management and communication.</p>
-      <a href="https://github.com/Pranav1405ML/CampusOS">View repository ↗</a>
-    </td>
-    <td width="50%">
-      <h3>🚁 AeroRoute</h3>
-      <p>An autonomous drone delivery simulator bringing together multiple engineering concepts.</p>
-      <a href="https://github.com/akshadapote07/AeroRoute">View repository ↗</a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## ◈ GitHub Analytics
 
 <p align="center">
